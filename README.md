@@ -14,7 +14,6 @@ You need to install the cryptography library in Python, or else the app will not
 
 **Requirements**
 You need to have these installed:
--Visual Studio with .NET desktop development.
 -Python 3.x.
 -The cryptography library.
 
